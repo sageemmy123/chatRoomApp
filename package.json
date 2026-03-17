@@ -15,7 +15,7 @@
   "author": "Emmanuel Opollo",
   "license": "MIT",
   "dependencies": {
-    "express": "^4.19.2",
+    "express": "^4.20.0",
     "nodemon": "^3.0.0",
     "socket.io": "^4.6.0"
   }
